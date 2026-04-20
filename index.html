@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KCI - Производство микротрубок и оптических кабелей</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <span class="logo-text">KCI</span>
+            </div>
+            <div class="nav-center">
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#hero" data-key="nav_home">Главная</a></li>
+                    <li><a href="#about" data-key="nav_about">О компании</a></li>
+                    <li><a href="#equipment" data-key="nav_equipment">Оборудование</a></li>
+                    <li><a href="#products" data-key="nav_products">Продукция</a></li>
+                    <li><a href="#plans" data-key="nav_plans">Планы</a></li>
+                    <li><a href="#contact" data-key="nav_contact">Контакты</a></li>
+                </ul>
+            </div>
+            <div class="nav-right">
+                <div class="language-switcher">
+                    <button class="lang-btn" data-lang="kk" title="Қазақша">KK</button>
+                    <button class="lang-btn" data-lang="ru" title="Русский">РУ</button>
+                    <button class="lang-btn" data-lang="en" title="English">EN</button>
+                </div>
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="hero-content">
+            <h1 data-key="hero_title">Завод по производству микротрубок и оптических кабелей</h1>
+            <p class="hero-subtitle" data-key="hero_subtitle">Передовые технологии для надежных коммуникаций</p>
+            <div class="hero-cta">
+                <a href="#products" class="btn btn-primary" data-key="btn_explore">Узнать больше</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title" data-key="about_title">О компании KCI</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p data-key="about_desc">На заводе кабельной продукции развернуто производство полного цикла по выпуску качественной микротрубки и оптических кабелей. Оборудование кабельного завода позволяет реализовать инновационные решения в области телекоммуникаций.</p>
+                    <div class="stats-grid">
+                        <div class="stat-card">
+                            <div class="stat-number">100%</div>
+                            <div class="stat-label" data-key="stat_fullcycle">Полный цикл производства</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number">3</div>
+                            <div class="stat-label" data-key="stat_products">Основных продуктов</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number">∞</div>
+                            <div class="stat-label" data-key="stat_quality">Контроль качества</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Equipment Section -->
+    <section id="equipment" class="equipment">
+        <div class="container">
+            <h2 class="section-title" data-key="equipment_title">Оборудование кабельного завода</h2>
+            <div class="equipment-intro">
+                <p data-key="equipment_desc">На заводе кабельной продукции развернуто производство полного цикла с использованием автоматизированных линий с программным управлением параметров производства.</p>
+            </div>
+            
+            <div class="equipment-grid">
+                <div class="equipment-item">
+                    <div class="equipment-icon">
+                        <i class="fas fa-industry"></i>
+                    </div>
+                    <h3 data-key="equip1_title">Siemens Automation</h3>
+                    <p data-key="equip1_desc">Компонентная база оборудования состоит из ведущих мировых поставщиков автоматики</p>
+                </div>
+
+                <div class="equipment-item">
+                    <div class="equipment-icon">
+                        <i class="fas fa-cogs"></i>
+                    </div>
+                    <h3 data-key="equip2_title">Bosch Components</h3>
+                    <p data-key="equip2_desc">Высокопроизводительное оборудование для надежного производства</p>
+                </div>
+
+                <div class="equipment-item">
+                    <div class="equipment-icon">
+                        <i class="fas fa-microchip"></i>
+                    </div>
+                    <h3 data-key="equip3_title">ADVANTECH Technology</h3>
+                    <p data-key="equip3_desc">Современные технологические решения для оптимизации процессов</p>
+                </div>
+
+                <div class="equipment-item">
+                    <div class="equipment-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3 data-key="equip4_title">Panasonic Systems</h3>
+                    <p data-key="equip4_desc">Интегрированные системы управления производством</p>
+                </div>
+
+                <div class="equipment-item">
+                    <div class="equipment-icon">
+                        <i class="fas fa-hourglass-end"></i>
+                    </div>
+                    <h3 data-key="equip5_title">Kaidemac Extrusion</h3>
+                    <p data-key="equip5_desc">Производство микротрубок на скоростных автоматизированных экструзионных линиях. Выпуск трубки с допуском по диаметру ±0.1 мм</p>
+                </div>
+
+                <div class="equipment-item">
+                    <div class="equipment-icon">
+                        <i class="fas fa-check-circle"></i>
+                    </div>
+                    <h3 data-key="equip6_title">Final Assembly</h3>
+                    <p data-key="equip6_desc">Финальная сборка машин произведено в КНР</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products">
+        <div class="container">
+            <h2 class="section-title" data-key="products_title">Наша продукция</h2>
+            
+            <div class="products-grid">
+                <!-- Product 1: Microtube -->
+                <div class="product-card">
+                    <div class="product-icon">
+                        <i class="fas fa-microchip"></i>
+                    </div>
+                    <h3 data-key="product1_title">Микротрубки KCI</h3>
+                    <p data-key="product1_desc">Высокопроизводительные микротрубки для защиты и прокладки волокна. Обеспечивают надежное экранирование и гибкость при монтаже. Выпускаются на скоростных автоматизированных экструзионных линиях производства Kaidemac с допуском по диаметру ±0.1 мм.</p>
+                    <ul class="product-features">
+                        <li data-key="feature_durable">Высокая прочность</li>
+                        <li data-key="feature_precise">Точные размеры (±0.1 мм)</li>
+                        <li data-key="feature_certified">Сертифицированная продукция</li>
+                    </ul>
+                </div>
+
+                <!-- Product 2: Packages -->
+                <div class="product-card">
+                    <div class="product-icon">
+                        <i class="fas fa-layer-group"></i>
+                    </div>
+                    <h3 data-key="product2_title">Пакеты микротрубок</h3>
+                    <p data-key="product2_desc">Компактные пакеты микротрубок для многоволоконных систем. Оптимизированы для максимальной плотности укладки и надежности. Производство плоских пакетов на 4 и 6 микротрубок с использованием специального инструмента.</p>
+                    <ul class="product-features">
+                        <li data-key="feature_compact">Компактный дизайн</li>
+                        <li data-key="feature_multicore">Многоволоконные системы</li>
+                        <li data-key="feature_reliable">Повышенная надежность</li>
+                    </ul>
+                </div>
+
+                <!-- Product 3: Cable -->
+                <div class="product-card">
+                    <div class="product-icon">
+                        <i class="fas fa-network-wired"></i>
+                    </div>
+                    <h3 data-key="product3_title">Оптический кабель KCI</h3>
+                    <p data-key="product3_desc">Полнофункциональные оптические кабели для дальних расстояний. Оборудованы защитой от механических повреждений и погодных условий. Типы ADSS и одностоечные конструкции для архиватных нитей.</p>
+                    <ul class="product-features">
+                        <li data-key="feature_longdist">Для дальних расстояний</li>
+                        <li data-key="feature_protected">Защищенные кабели</li>
+                        <li data-key="feature_robust">Стойкость к воздействиям</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="production-specs">
+                <h3 data-key="specs_title">Технические характеристики производства</h3>
+                <div class="specs-grid">
+                    <div class="spec-item">
+                        <span class="spec-label" data-key="spec_speed">Скорость производства трубки:</span>
+                        <span class="spec-value">80 м/мин</span>
+                    </div>
+                    <div class="spec-item">
+                        <span class="spec-label" data-key="spec_package">Диаметр пакета:</span>
+                        <span class="spec-value">14 мм</span>
+                    </div>
+                    <div class="spec-item">
+                        <span class="spec-label" data-key="spec_production">Производство пакетов:</span>
+                        <span class="spec-value">120 м/мин (2 линии)</span>
+                    </div>
+                    <div class="spec-item">
+                        <span class="spec-label" data-key="spec_sync">Синхронизация:</span>
+                        <span class="spec-value">До 7 трубок</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Plans Section -->
+    <section id="plans" class="plans">
+        <div class="container">
+            <h2 class="section-title" data-key="plans_title">Планы по развитию</h2>
+            
+            <div class="plans-list">
+                <div class="plan-item">
+                    <div class="plan-icon">
+                        <i class="fas fa-print"></i>
+                    </div>
+                    <div class="plan-content">
+                        <h3 data-key="plan1_title">Автоматизация маркировки</h3>
+                        <p data-key="plan1_desc">Необходимо дооснастить линии струйными принтерами для нанесения маркировки. Планируется закупка двух комплектов: один для маркировки белой краской, второй для нанесения маркировки черными чернилами. Маркировка может наноситься как на трубке, так и на кабеле.</p>
+                    </div>
+                </div>
+
+                <div class="plan-item">
+                    <div class="plan-icon">
+                        <i class="fas fa-expand"></i>
+                    </div>
+                    <div class="plan-content">
+                        <h3 data-key="plan2_title">Расширение номенклатуры</h3>
+                        <p data-key="plan2_desc">Для расширения номенклатуры производимых кабелей и выпуска самонесущих кабелей типа ADSS. Планируется закупка оборудования для армировки нитей и производства усиленных конструкций.</p>
+                    </div>
+                </div>
+
+                <div class="plan-item">
+                    <div class="plan-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <div class="plan-content">
+                        <h3 data-key="plan3_title">Повышение производительности</h3>
+                        <p data-key="plan3_desc">Для увеличения производительности по микротрубке и соответственно возможностям производства пакетов с большим числом трубок. Планируется заключить контракт на поставку дополнительной линии производства микротрубок. Новая линия позволит выпускать трубки диаметром 14 мм со скоростью 80 м/мин, что обеспечит синхронизацию производительности пакетов с числом трубок до 7.</p>
+                    </div>
+                </div>
+
+                <div class="plan-item">
+                    <div class="plan-icon">
+                        <i class="fas fa-cube"></i>
+                    </div>
+                    <div class="plan-content">
+                        <h3 data-key="plan4_title">Производство плоских пакетов</h3>
+                        <p data-key="plan4_desc">Для производства плоских пакетов на 4 и 6 микротрубок предлагается закупить инструмент для линии наложения обойки пакета.</p>
+                    </div>
+                </div>
+
+                <div class="plan-item">
+                    <div class="plan-icon">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <div class="plan-content">
+                        <h3 data-key="plan5_title">Расширение ассортимента продукции</h3>
+                        <p data-key="plan5_desc">Расширения ассортимента выпускаемой продукции предлагается закупить автоматизированные линии для производства трубок капельного орошения производства производительностью до 260 м/мин. Также автоматизированные линии для производства гофрированных одностенных труб диаметром 16-32 мм.</p>
+                    </div>
+                </div>
+
+                <div class="plan-item">
+                    <div class="plan-icon">
+                        <i class="fas fa-flask"></i>
+                    </div>
+                    <div class="plan-content">
+                        <h3 data-key="plan6_title">Сертификационные испытания</h3>
+                        <p data-key="plan6_desc">Для проверки соответствия выпускаемой продукции расчётным техническим характеристикам необходимо закупить испытательные установки и лабораторное оборудование. Для проведения сертификационных испытаний на задувку микротрубок и микрокабелей необходимо построить и оснащение современного тестового трека для проверки характеристик задувки кабелей в реальных условиях прокладки, а также сертификация материалов и исполнителей работ.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title" data-key="contact_title">Контакты</h2>
+            
+            <div class="contact-grid">
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <h3 data-key="contact_email">Email</h3>
+                    <a href="mailto:office@kci-kentau.kz">office@kci-kentau.kz</a>
+                </div>
+                
+                <div class="contact-item">
+                    <i class="fas fa-phone"></i>
+                    <h3 data-key="contact_phone">Телефон</h3>
+                    <a href="tel:+77759907573">+7 775 990 75 73</a>
+                </div>
+                
+                <div class="contact-item">
+                    <i class="fas fa-globe"></i>
+                    <h3 data-key="contact_website">Веб-сайт</h3>
+                    <a href="https://kci-kentau.kz" target="_blank">kci-kentau.kz</a>
+                </div>
+            </div>
+
+            <div class="contact-cta">
+                <p data-key="contact_message">Спасибо за внимание!</p>
+                <p data-key="contact_message2">Мы рады сотрудничеству и готовы ответить на ваши вопросы.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 KCI Kentau. <span data-key="footer_rights">Все права защищены.</span></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
